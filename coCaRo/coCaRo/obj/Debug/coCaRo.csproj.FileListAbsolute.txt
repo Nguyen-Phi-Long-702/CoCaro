@@ -1,0 +1,35 @@
+D:\Workspace\cs_LapTrinhTrucQuan\coCaRo\coCaRo\bin\Debug\coCaRo.exe.config
+D:\Workspace\cs_LapTrinhTrucQuan\coCaRo\coCaRo\bin\Debug\coCaRo.exe
+D:\Workspace\cs_LapTrinhTrucQuan\coCaRo\coCaRo\bin\Debug\coCaRo.pdb
+D:\Workspace\cs_LapTrinhTrucQuan\coCaRo\coCaRo\obj\Debug\coCaRo.csproj.AssemblyReference.cache
+D:\Workspace\cs_LapTrinhTrucQuan\coCaRo\coCaRo\obj\Debug\coCaRo.Form1.resources
+D:\Workspace\cs_LapTrinhTrucQuan\coCaRo\coCaRo\obj\Debug\coCaRo.Properties.Resources.resources
+D:\Workspace\cs_LapTrinhTrucQuan\coCaRo\coCaRo\obj\Debug\coCaRo.csproj.GenerateResource.cache
+D:\Workspace\cs_LapTrinhTrucQuan\coCaRo\coCaRo\obj\Debug\coCaRo.csproj.CoreCompileInputs.cache
+D:\Workspace\cs_LapTrinhTrucQuan\coCaRo\coCaRo\obj\Debug\coCaRo.exe
+D:\Workspace\cs_LapTrinhTrucQuan\coCaRo\coCaRo\obj\Debug\coCaRo.pdb
+D:\Workspace\cs_LapTrinhTrucQuan\coCaRo\coCaRo\obj\Debug\coCaRo.exe.config
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\bin\Debug\coCaRo.exe.config
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\bin\Debug\coCaRo.exe
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\bin\Debug\coCaRo.pdb
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\obj\Debug\coCaRo.csproj.AssemblyReference.cache
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\obj\Debug\coCaRo.Form1.resources
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\obj\Debug\coCaRo.Properties.Resources.resources
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\obj\Debug\coCaRo.csproj.GenerateResource.cache
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\obj\Debug\coCaRo.csproj.CoreCompileInputs.cache
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\obj\Debug\coCaRo.exe
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\obj\Debug\coCaRo.pdb
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\obj\Debug\coCaRo.FormLogin.resources
+D:\Rin\Học\LTTQ\coCaRo - Copy\coCaRo\obj\Debug\coCaRo.exe.config
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\bin\Debug\coCaRo.exe.config
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\bin\Debug\coCaRo.exe
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\bin\Debug\coCaRo.pdb
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Debug\coCaRo.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Debug\coCaRo.exe.config
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Debug\coCaRo.Form1.resources
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Debug\coCaRo.FormLogin.resources
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Debug\coCaRo.Properties.Resources.resources
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Debug\coCaRo.csproj.GenerateResource.cache
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Debug\coCaRo.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Debug\coCaRo.exe
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Debug\coCaRo.pdb

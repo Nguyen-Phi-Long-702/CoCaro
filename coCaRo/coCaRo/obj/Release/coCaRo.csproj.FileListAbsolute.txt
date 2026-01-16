@@ -1,0 +1,11 @@
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\bin\Release\coCaRo.exe.config
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\bin\Release\coCaRo.exe
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\bin\Release\coCaRo.pdb
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Release\coCaRo.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Release\coCaRo.Form1.resources
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Release\coCaRo.FormLogin.resources
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Release\coCaRo.Properties.Resources.resources
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Release\coCaRo.csproj.GenerateResource.cache
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Release\coCaRo.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Release\coCaRo.exe
+C:\Users\DELL\Desktop\coCaRo\coCaRo\coCaRo\obj\Release\coCaRo.pdb
